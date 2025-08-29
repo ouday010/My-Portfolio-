@@ -1,0 +1,34 @@
+.skills-content .right .java::before {
+    width: 70%;
+    background: var(--primary-color);
+}
+
+.skills-content .right .mysql::before {
+    width: 75%;
+    background: var(--info-color);
+}
+
+.skills-content .right .powerbi::before {
+    width: 70%;
+    background: var(--warning-color);
+}
+
+.skills-content .right .pygame::before {
+    width: 60%;
+    background: var(--danger-color);
+}
+
+.skills-content .right .aiml::before {
+    width: 50%;
+    background: var(--success-color);
+}
+
+.skills-content .right .communication::before {
+    width: 85%;
+    background: var(--primary-color);
+}
+
+.skills-content .right .adaptability::before {
+    width: 80%;
+    background: var(--info-color);
+}
